@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy New Year 2027, Bea</title>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="lock">
+  <i class="curtain l"></i><i class="curtain r"></i>
+  <div class="panel glass">
+    <i class="ring"></i><i class="ring"></i><i class="ring"></i>
+    <h1 class="script">Baby, our next year begins soon</h1>
+    <p>Stay with me until midnight. I saved something for you.</p>
+    <div id="clock"></div>
+    <button id="ready" class="pill beat">♪ Tap to turn on our song</button>
+  </div>
+  <div id="big" aria-live="assertive"></div>
+</div>
+<div id="flash"></div><div id="hny" class="script"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="music" class="pill" aria-pressed="false">♪ Play our song</button>
+<button id="preview" class="pill">Preview Unlock</button>
+
+<nav class="glass"><a href="#hero">Home</a><a href="#love">Letter</a><a href="#albums">Our photos</a></nav>
+<main>
+  <section id="hero">
+    <button id="badge" class="pill beat">♥ For <span id="name"></span></button>
+    <div class="year">2027</div>
+    <p id="subtitle"></p>
+    <canvas id="bouquet" role="img" aria-label="Animated bouquet of pink and red tulips"></canvas>
+    <button id="send" class="pill glow">♥ Send love to Baby</button>
+  </section>
+  <section id="love" class="rv">
+    <h2 class="script">A letter for you, Bea</h2>
+    <button id="env" aria-label="Open the love letter">
+      <i class="back"></i><i class="flap"></i><i class="pocket"></i><i class="seal beat">♥</i>
+    </button>
+    <p class="hint">Tap the seal to open</p>
+    <article id="letter" hidden>
+      <div id="text" contenteditable="true" spellcheck="false"></div>
+      <button id="fold" class="pill">Fold it back</button>
+    </article>
+  </section>
+  <section id="albums" class="rv">
+    <h2 class="script">Our little moments</h2>
+    <div id="tabs" class="glass"><i></i></div>
+    <div id="grid"></div>
+  </section>
+</main>
+<div id="box" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="pill x">Close</button><button class="pill prev" aria-label="Previous">‹</button>
+  <figure><img alt=""><figcaption></figcaption></figure>
+  <button class="pill next" aria-label="Next">›</button>
+</div>
+<script src="fireworks.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
